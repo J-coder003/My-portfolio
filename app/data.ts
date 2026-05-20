@@ -1,0 +1,215 @@
+export const navLinks = [
+  { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
+  { label: "Projects", href: "#projects" },
+  { label: "Skills", href: "#skills" },
+  { label: "Certs", href: "#certs" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const stats = [
+  { num: "3+", label: "Years Experience" },
+  { num: "11+", label: "Systems Pen Tested" },
+  { num: "6+", label: "Live Projects" },
+  { num: "20+", label: "Certifications" },
+];
+
+export const experiences = [
+  {
+    role: "CEO & Founder",
+    company: "Dravyn Tech",
+    period: "2023 – Present",
+    color: "purple",
+    desc: "Founded and lead a software development, cybersecurity, and AI company. Architecting Orithia AI — a secure chatbot with login, history syncing, file handling, and threat-aware features. Overseeing all engineering, product, and security decisions across the company.",
+    tags: ["React", "Next.js", "Node.js", "MongoDB", "AI Systems", "Cloud", "Cybersecurity"],
+  },
+  {
+    role: "Head of IT",
+    company: "Darlyn-Alt Global Ltd",
+    period: "2023 – Present",
+    color: "blue",
+    desc: "Designed the full software architecture for Darlyn-Alt — Website, Mobile App, and Admin dashboard. Conducted authorized penetration testing and threat analysis on 11 live production systems. Delivered comprehensive vulnerability reports (Critical/High/Medium/Low) with proof-of-concept findings and remediation steps.",
+    tags: ["Next.js", "React Native", "NestJS", "FastAPI", "Burp Suite", "Nmap", "OWASP ZAP", "SQLMap"],
+  },
+  {
+    role: "Cybersecurity Intern",
+    company: "SabreCWA",
+    period: "2024 – Present",
+    color: "teal",
+    desc: "Performing professional security assessments and vulnerability analysis under expert mentorship. Contributing to real-world threat intelligence, security operations, and incident response at an enterprise level.",
+    tags: ["Security Assessment", "Threat Intelligence", "Incident Response", "Vulnerability Analysis"],
+  },
+];
+
+export const projects = [
+  {
+    name: "Darlyn-Alt Platform Suite",
+    desc: "Full software architecture — Website, Mobile App, and Admin dashboard. Integrates company workflows, payment solutions, and user management.",
+    status: "live",
+    color: "blue",
+    icon: "building",
+    tags: ["Next.js", "React Native", "Node.js", "MongoDB", "Firebase"],
+  },
+  {
+    name: "Orithia AI",
+    desc: "Secure AI chatbot with login, history syncing, file upload handling, and threat-aware functionalities. Being built under Dravyn Tech.",
+    status: "dev",
+    color: "purple",
+    icon: "robot",
+    tags: ["AI", "Next.js", "Python FastAPI", "Node.js", "MongoDB"],
+  },
+  {
+    name: "ClassSync",
+    desc: "Real-time academic synchronization platform. Live schedule updates, push notifications, and role-based access for students and admins.",
+    status: "live",
+    color: "teal",
+    icon: "school",
+    tags: ["React", "Node.js", "MongoDB", "WebSockets"],
+  },
+  {
+    name: "Sabre Security Assessments",
+    desc: "Full-scope pen tests on 11 live production systems. Tested OWASP Top 10 using Nmap, Burp Suite, SQLMap, Gobuster, Hydra, and testssl.sh.",
+    status: "complete",
+    color: "red",
+    icon: "shield",
+    tags: ["Burp Suite", "Nmap", "SQLMap", "OWASP Top 10", "Kali Linux"],
+  },
+  {
+    name: "Oracle Cloud Deployment",
+    desc: "Cloud infrastructure deployment, server hardening, CI/CD pipeline setup, and monitoring for production workloads on Oracle Cloud.",
+    status: "live",
+    color: "blue",
+    icon: "cloud",
+    tags: ["Oracle Cloud", "AWS S3", "IAM", "Docker", "CI/CD", "Linux"],
+  },
+  {
+    name: "Jreason Platform",
+    desc: "Rebuilt React + MongoDB platform with improved architecture, data syncing, security hardening, and optimised API performance.",
+    status: "complete",
+    color: "purple",
+    icon: "bolt",
+    tags: ["React", "MongoDB", "Node.js", "Express"],
+  },
+  {
+    name: "Dravyn Development",
+    desc: "Building Dravyn Tech's internal development and security tools, including a custom CMS, project management dashboard, and security monitoring system, Dravyn Sentinel, Authentication as a service, and more.",
+    status: "dev",
+    color: "teal",
+    icon: "bolt",
+    tags: ["React", "MongoDB", "Node.js", "Express"],
+  },
+];
+
+export const skillGroups = [
+  {
+    title: "Frontend",
+    icon: "layout",
+    color: "purple",
+    skills: ["React.js", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "React Native"],
+  },
+  {
+    title: "Backend",
+    icon: "server",
+    color: "blue",
+    skills: ["Node.js", "Express.js", "NestJS", "Python FastAPI", "REST APIs", "WebSockets"],
+  },
+  {
+    title: "Databases & Cloud",
+    icon: "database",
+    color: "teal",
+    skills: ["MongoDB", "PostgreSQL", "Firebase", "Oracle Cloud", "AWS S3 & IAM", "Vercel", "Docker"],
+  },
+  {
+    title: "Cybersecurity",
+    icon: "shield-lock",
+    color: "red",
+    skills: ["Penetration Testing", "OWASP Top 10", "Digital Forensics", "Threat Analysis", "Secure Coding", "API Security", "Network Defense"],
+  },
+  {
+    title: "Security Tools",
+    icon: "terminal",
+    color: "red",
+    skills: ["Kali Linux", "Nmap", "Burp Suite", "Wireshark", "Metasploit", "SQLMap", "OWASP ZAP", "Gobuster", "Hydra", "testssl.sh"],
+  },
+  {
+    title: "AI & Automation",
+    icon: "cpu",
+    color: "purple",
+    skills: ["AI Systems Dev", "n8n Automation", "Prompt Engineering", "LLM Integration", "IoT Integration"],
+  },
+];
+
+export const certifications = [
+  {
+    name: "Google Cybersecurity Professional Certificate",
+    issuer: "Google / Coursera",
+    year: "May 2026",
+    color: "#4285F4",
+    abbr: "G",
+    note: "9 Courses — Python, Linux, SQL, SIEM, IDS",
+  },
+  {
+    name: "Google AI Professional Certificate",
+    issuer: "Google / Coursera",
+    year: "May 2026",
+    color: "#34A853",
+    abbr: "G",
+    note: "7 Courses — AI Fundamentals, Data Analysis, App Building",
+  },
+  {
+    name: "Certified in Cybersecurity (CC)",
+    issuer: "ISC²",
+    year: "April 2026",
+    color: "#6366f1",
+    abbr: "ISC²",
+    note: "All 5 Domains — Security, Network, Access Control",
+  },
+  {
+    name: "Ethical Hacker",
+    issuer: "Cisco Networking Academy",
+    year: "2024",
+    color: "#049fd9",
+    abbr: "Cisco",
+    note: "Ethical hacking methodologies",
+  },
+  {
+    name: "Cyber Threat Management",
+    issuer: "Cisco Networking Academy",
+    year: "2024",
+    color: "#049fd9",
+    abbr: "Cisco",
+    note: "Threat intelligence & incident response",
+  },
+  {
+    name: "Junior Cybersecurity Analyst",
+    issuer: "Cisco Networking Academy",
+    year: "2024",
+    color: "#049fd9",
+    abbr: "Cisco",
+    note: "Full career path certification",
+  },
+  {
+    name: "Network Defense",
+    issuer: "Cisco Networking Academy",
+    year: "2024",
+    color: "#049fd9",
+    abbr: "Cisco",
+    note: "Network monitoring & defense",
+  },
+  {
+    name: "Endpoint Security",
+    issuer: "Cisco Networking Academy",
+    year: "2024",
+    color: "#049fd9",
+    abbr: "Cisco",
+    note: "Endpoint protection & management",
+  },
+  {
+    name: "No-Code AI Agent Builder",
+    issuer: "Simplilearn (n8n)",
+    year: "2024",
+    color: "#ea4b71",
+    abbr: "n8n",
+    note: "Workflow automation & AI agents",
+  },
+];
