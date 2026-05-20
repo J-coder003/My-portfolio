@@ -8,10 +8,10 @@ export const navLinks = [
 ];
 
 export const stats = [
-  { num: "3+", label: "Years Experience" },
-  { num: "11+", label: "Systems Pen Tested" },
+  { num: "5+", label: "Years Experience" },
+  { num: "7+", label: "Systems Pen Tested" },
   { num: "6+", label: "Live Projects" },
-  { num: "20+", label: "Certifications" },
+  { num: "15+", label: "Certifications" },
 ];
 
 export const experiences = [
@@ -34,7 +34,7 @@ export const experiences = [
   {
     role: "Cybersecurity Intern",
     company: "SabreCWA",
-    period: "2024 – Present",
+    period: "2026 – Present",
     color: "teal",
     desc: "Performing professional security assessments and vulnerability analysis under expert mentorship. Contributing to real-world threat intelligence, security operations, and incident response at an enterprise level.",
     tags: ["Security Assessment", "Threat Intelligence", "Incident Response", "Vulnerability Analysis"],
